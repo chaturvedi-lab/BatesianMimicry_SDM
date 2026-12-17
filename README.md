@@ -12,6 +12,8 @@ These are the scripts associated with the manuscript titled "Malleable mimics: c
 
 04_phenology.R = analyzing phenological patterns of models and mimics
 
+05_* files = running SDM analyses using maxnet package in R. The same scripts were used for all other mimic species.
+
 06_niche_breadth.R = Calculating Levin's B and Schoener's D niche breadth metrics
 
 07_joint_sdm.R = Conducting joint SDM analyses using webSDM

@@ -1,0 +1,1 @@
+These are the scripts associated with the manuscript titled "Malleable mimics: climate change alters the phenology and distribution of a Batesian mimicry complex" by Ashley Hoguet, Jake Grossman, and Samridhi Chaturvedi. 
